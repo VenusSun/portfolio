@@ -30,3 +30,7 @@ assets/
 ## 本地预览
 
 直接双击 `index.html` 即可（无需服务器）；或 `python -m http.server` 后访问。
+
+## 联系（仅备用邮箱）
+
+ugxje332@outlook.com
